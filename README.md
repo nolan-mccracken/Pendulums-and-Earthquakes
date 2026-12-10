@@ -234,6 +234,9 @@ Already completed: 0
 Remaining to run:  648
 Parallel workers:  9
 ```
+## Previous Versions
+
+Earlier and exploratory code for the physical pendulum simulations, including scripts not included here, can be found [here](https://github.com/MichaelTellis/NPendulum). This repository is the cleaned-up version.
 
 ## License
 This project is licensed under the MIT License - see the LICENSE file for details.
