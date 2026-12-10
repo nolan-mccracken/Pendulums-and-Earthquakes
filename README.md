@@ -39,6 +39,12 @@ Uses **Python 3.13**.
    pip install -r requirements.txt
    ```
 
+4. To run available Python files, navigate to code folder:
+
+   ```
+   cd 'Python Code'
+   ```
+
 To see all available settings you can adjust:
 
 ```
