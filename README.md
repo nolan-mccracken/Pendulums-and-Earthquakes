@@ -10,6 +10,7 @@ By focusing on the real-world scenario of damping or acting as a buffer against 
 ## Paper
 
 **[Behavior of Multiple Pendulums](Paper_Behavior_of_Multiple_Pendulums.pdf)** (PDF)
+
 Physics 88 Capstone Project, UC Berkeley, December 2026
 Adler Bliske, Oren Cohen, Nathan Ehrlich, Nolan McCracken, Cagan Okur, Michael Tellis
 
