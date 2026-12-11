@@ -7,11 +7,23 @@ The code written utilizes this energy form for complex scenarios for pendulums t
 
 By focusing on the real-world scenario of damping or acting as a buffer against the impulse caused by earthquakes, our model can be evaluated for relevance and implications.
 
+## Paper
+
+**[Behavior of Multiple Pendulums](Paper_Behavior_of_Multiple_Pendulums.pdf)** (PDF)
+Physics 88 Capstone Project, UC Berkeley, December 2026
+Adler Bliske, Oren Cohen, Nathan Ehrlich, Nolan McCracken, Cagan Okur, Michael Tellis
+
+The paper covers how we derived the equations of motion for an N-link physical pendulum using Lagrangian mechanics. It also covers how we added damping and earthquake-driven pivot motion to our simulation. It also explains our testing of the validity of the simulation using normal modes and an analysis of the various SciPy integration methods by how well each conserves energy. We ran over 24,000 earthquake simulations to find which design choices lower the peak acceleration of the bottom mass, a quantity that matters for protecting sensitive equipment from seismic shaking. Our analysis concludes that longer and more links can lower the bottom mass's peak acceleration; A center of mass in line with the pivot gives the lowest acceleration.
+
+The paper also covers the model's limits, including but not limited to: links are rigid, motion stays in one plane, and only horizontal ground shaking is included.
+
 ## Table of Contents
 - [Project Description](#pendulums--earthquakes)
+- [Paper](#paper)
 - [Installation](#installation)
 - [Features](#features)
 - [Usage & Examples](#usage--examples)
+- [Previous Versions](#previous--versions)
 - [License](#license)
 - [Authors](#authors)
 
