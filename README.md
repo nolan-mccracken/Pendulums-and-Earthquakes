@@ -24,7 +24,7 @@ The paper also covers the model's limits, including but not limited to: links ar
 - [Installation](#installation)
 - [Features](#features)
 - [Usage & Examples](#usage--examples)
-- [Previous Versions](#previous--versions)
+- [Previous Versions](#previous-versions)
 - [License](#license)
 - [Authors](#authors)
 
